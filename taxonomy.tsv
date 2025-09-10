@@ -1,0 +1,693 @@
+Feature ID	Taxon	Confidence
+7976055ac0ee10762fafd130ba6f069b	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Faecalibaculum	0.999997473
+48ddab680f67c18dcb89e9fb209896d4	d__Bacteria; p__Verrucomicrobiota; c__Verrucomicrobiae; o__Verrucomicrobiales; f__Akkermansiaceae; g__Akkermansia; s__Akkermansia muciniphila_D_776786	0.999656068
+e4a9cd283bb59880226978401fdcc8d3	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella muris	0.968785816
+de5ec14e29cdbd6a9d89812e91cf6532	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Ligilactobacillus	0.969067175
+b6b1bad8bfb4542fb2ea8afb7e0cec26	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.890845814
+38a1554a29d433c8094a2151a98169c2	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Muribaculum; s__Muribaculum gordoncarteri	0.99814267
+751c936a845fdfa9ba9a72a2178f8980	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Rikenellaceae; g__Alistipes_A_871400; s__	0.993867639
+6a00292a2e21e0b99e604b69910d6dac	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella sp001689575	0.745410866
+4e139806f2e04a87aa5d5d776ef0d7df	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae	0.759822386
+d009b52291e7bf56bc26f244f2150e33	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Atopobiaceae; g__NM07-P-09; s__	0.999765366
+c2fd8f5803079e13aee2272ac78ba425	d__Bacteria; p__Actinobacteriota; c__Actinomycetia; o__Actinomycetales; f__Bifidobacteriaceae; g__Bifidobacterium_388775	0.998883123
+9f173b1a702309234dccc9abb5d2f943	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Lactobacillus	0.999668152
+dc25e610f3c0b2adbfec09b87f482ce9	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Dubosiella; s__Dubosiella newyorkensis	0.999976648
+9c34bd861ef5c989e8e955c489c510f5	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Haloplasmatales_A; f__Turicibacteraceae; g__Turicibacter	0.726213004
+473407b1ff6c8e1e9f4af5c57d5c0938	d__Bacteria	0.97996251
+57606e07b790c2b3ecd00a57c0d5ff40	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Dubosiella; s__Dubosiella sp000403415	0.999371982
+d1e8f536d37e2c3a18b063031a4d6018	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__UBA7173; s__UBA7173 sp004102805	0.975090276
+61a663329d56b139a0e65e3db0edbd17	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-873; s__CAG-873 sp011959565	0.995866379
+1efdb234513365cf7233f54bc250ddaf	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.762535046
+fd73815e6111d77a231d054b9489c01e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__UBA9414; s__	0.980622571
+11f6faa007adab6bda5d1ec0c404a2f5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999768296
+90caf4294b9098ea1614de1025c7dc5c	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Muribaculum; s__Muribaculum intestinale	0.999797134
+edd9ab4aaa7fe0028b6cc0ee53967f12	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Peptostreptococcaceae_256921	0.997809171
+655551f30f944e4cceebbbcd592bd967	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Ruminiclostridium_E; s__Ruminiclostridium_E siraeum	0.926868312
+b8d4dde2a6eb23f8eb4c0585a3c491ee	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.9625813
+d83b654a253618710153c5d7ef23dd0d	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Paramuribaculum; s__Paramuribaculum intestinale	0.999719644
+48ff5c0a0f82d94408256983d377c7dc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Clostridiales; f__Clostridiaceae_222000; g__Clostridium_T; s__Clostridium_T disporicum_203972	0.86718687
+3c59a0daef5af1e72e787436b8a2a21b	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Faecalibaculum	0.999988327
+575e3b68e70a3517d5143ea12f976b93	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__UBA6985; s__UBA6985 sp900314465	0.815471324
+e9270bb0097d5e1f1531e57756db613b	d__Bacteria; p__Firmicutes_B_370539; c__Peptococcia; o__Peptococcales; f__Peptococcaceae_369362; g__Peptococcus; s__Peptococcus niger	0.986237357
+89ca77b78465a9ca7e38a73a3b5e3cc9	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_G; s__	0.915428127
+a330df8d65272d6b061e313ca05eb4f0	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.967854955
+ec717ef158250f6120b8c0c28d6210e2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.95535788
+80e05f19a0fa39be59716eabb434405e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.893612524
+44a3bf8bb8145ad4193cb93881634bb4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999841467
+12f9f7a870c79da369c5784e9a492ae7	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Muribaculum; s__Muribaculum gordoncarteri	0.975190658
+38363cca6e311a0c254e6025798cf429	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-485; s__CAG-485 sp002362485	0.999487034
+26baf3edbefd5cdc92b043682dcac885	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2; s__	0.967549557
+0bc61ad3deea0000e877748e5f2783bb	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae	0.845400147
+7b7db6709cdcd4ee9c70899ad004120d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Faecousia; s__Faecousia sp000434635	0.975730841
+710370830cd53afc4091a616429081c5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__CAG-269 sp000431335	0.716010507
+fdcf86aa77f6d56837ce1048857fe318	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.814665991
+f4d496533895d5822e9bf55cf5d492aa	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.99880966
+650655a1b4c568c197708e95f36bc472	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.877521637
+9a0889db357b3373d5e710a56b4cd00c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.997166424
+bb727a7c9cc12dbab67ec20487c9cdd8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__1XD42-69; s__1XD42-69 sp009911505	0.962512447
+fe5f86db94913077bb8ed95bfb703991	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__UBA7173; s__UBA7173 sp004102805	0.98035438
+83198880ac10c2d6a550bffd2f0c73e5	d__Bacteria	0.973118283
+1f02d4436f2711f5373de74488758043	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Lawsonibacter; s__Lawsonibacter butyricus	0.983203245
+cbb390878a617f352c592b7e19900dc0	Unassigned	0.769088153
+2e2dad7e339da3fe5662f202fd30975a	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella muris	0.998133994
+df0024b299af2b14416c831e771d7e72	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Staphylococcales; f__Staphylococcaceae; g__Staphylococcus	0.835137802
+7f411822007fe88174df6a26fece9d7c	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Staphylococcales; f__Staphylococcaceae	0.833903256
+192dd3d5d6a8dba01681576beb67d66d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__; s__	0.702091459
+c65271a20323e0254ab5f1c09e26a8f5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.872214332
+11dbd5cb1aa7dd58446ec1e8d09731cd	Unassigned	0.818610333
+86d95e62dcf7ebbb33564d363c2572ff	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Peptostreptococcaceae_256921	0.999041325
+53b22615204bd0604edce2be4575d767	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__CAG-314; g__CAG-314; s__CAG-314 sp900551395	0.88923723
+2e923acc5f8842908bbf6aa530bb7eb2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Lawsonibacter	0.976226152
+b378096610a76b104f24c2052c8611e8	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella sp001689575	0.999940942
+328cde93508e4204a769f52881fabab8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Ruminococcus_C_58660; s__Ruminococcus_C_58660 sp000433635	0.987685697
+90758c9fec9b5d0482c6423495ae8398	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Paramuribaculum; s__Paramuribaculum sp000431155	0.943582771
+80cca77fa05be7b2b04bcd5517694f64	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999959794
+d505762952155113dad007d4a203c3c2	Unassigned	0.778035953
+587670ed562649593b71e03633ebb333	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__G11; s__	0.745904397
+30e72e9700794fe8768d0cec97919280	d__Bacteria	0.979511815
+803988057c13b84259de4ef42b05ccdf	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.942571722
+4b6c7833d508278fb2cb26b69083e454	Unassigned	0.778749619
+2b464e2897f44c291220bc57e177c0df	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.79445337
+0436135f6c8b06c4a32a37f26fd4e5b2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.965026015
+f5388dc0903782912743e2fef49724b6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae; g__Coprocola; s__	0.995969159
+0f28fe874da08251c840d5031673ba7e	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__Adlercreutzia_404257	0.974910187
+cc979727020cba7e79028b6499f765f5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Sporofaciens	0.820877101
+a08ca6b9a1f2acc4492b6c16f81db59c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999617393
+fc5f268ea8f170413c1174cb440450bb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.885486751
+e390b8ceabd0159f80b564ea4920b6f8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae	0.999725508
+6c96007dd5c71c70c0d27ed6a7430f2b	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Coprobacillaceae; g__Erysipelatoclostridium; s__Clostridium cocleatum	0.884588176
+9cbbce7cf19d4788bb6a3dbb6204885e	Unassigned	0.795925232
+56ff1dc8b9107f754b867f902eb4ede0	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__; s__	0.784136546
+1b510624221f7e0191c9980c347f99ef	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.996850529
+af0b8a3330e2bb948eccbba03c2e981c	Unassigned	0.772975281
+97f849ff691755110d9a56d071c14ad3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__COE1; s__COE1 sp000403215	0.999778002
+2a1077f47f46d80a5a3a052f80dc06cb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.904337348
+ee70bd710064643be5eb6adb1892a25f	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales	0.741118506
+0fcd7b6fb899af8858fba3070752df8c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2; s__	0.714740981
+ef78fe96c6d539f65b47fcf246e39f2c	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Mycoplasmatales; f__Mycoplasmoidaceae; g__Ureaplasma; s__Ureaplasma sp900544585	0.809418258
+497edbc2fd7bb8d5b6090510c078ca64	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.827753804
+c7f03ad4813622e295a4159944e3dd8b	d__Bacteria	0.984211898
+c666dbd843ef634ef5d588228fe72795	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.952969752
+0a7aaf70e76a58af719f1d2e51a12e66	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae	0.985326374
+ac18f6a0d8fd89fa8a01f274d1ae1238	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__CAG-95; s__CAG-95 sp000403495	0.979291292
+bac6395fb5820460abe7965cf580070e	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.903955527
+71b39694132515c2d89975225c7c704b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.934519317
+5e683370e100d815241f60cd8dc5542f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Eubacterium_R	0.992259607
+8344df99be3ea0bed9408b93f6a0721c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Paralachnospira; s__Paralachnospira sp902363445	0.987516294
+b261cc327fd744abf7962f231a1ab85d	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales_595427; f__Burkholderiaceae_A_595427; g__Parasutterella; s__Parasutterella sp009767915	0.999887792
+f4588525a5511c7b0145f98fafca1b9a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.918428769
+7acc9f2e0676c692505aa143c9ce300d	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.934384106
+28728b7c0307d80bc54abbb9ecfbc149	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999836455
+bccb4f77aea3d0dbc9f2ccec43a3c25e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Ventrisoma; s__Ventrisoma faecale	0.719243515
+3c15f2d275f6fe54eccdd01eb72827d8	d__Bacteria; p__Firmicutes_B_370539; c__Dehalobacteriia; o__Dehalobacteriales; f__Dehalobacteriaceae; g__; s__	0.990450512
+9627d2c2e3f80e06ab3ae4865186e057	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.936336103
+82f6eb83b05bb89a8783eee3202b6faf	d__Bacteria; p__Desulfobacterota_I; c__Desulfovibrionia; o__Desulfovibrionales; f__Desulfovibrionaceae; g__Desulfovibrio_R_446353	0.759976287
+4c4d016e18fa56da72f70899c9d01f8f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.987752712
+8ec70e632003d2e5e834e5c27a2efd21	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Dysosmobacter	0.938488446
+0a5dc49565ee350ddace4bf54eb278e8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__CAG-314; g__CAG-314; s__	0.993535972
+0e299a8974b407b100ac889810bd78b3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__	0.967790294
+9ff2d0f6bcfbc026b428a6884676b9a6	d__Bacteria	0.994328426
+a7c3b087260cfd1ce6a161ba803ec44d	d__Bacteria	0.996600833
+df7d3036922d05846eacda3779892088	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__CAG-95; s__CAG-95 sp009917455	0.999779198
+78961894c229d9f7ea6dde1223ed81de	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.989585084
+7a1f39c69bff87751b43579a4c0a1fae	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__UBA3282; s__UBA3282 sp003611805	0.951910006
+faf9e0b75259a58eff13b1a2f532ebf7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.997675022
+c7565d9c1625525e4d95bcc105bccca7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter muris	0.995235168
+1453bdc16a079f716a3d183ab819bc81	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_J; s__Eubacterium_J plexicaudatum	0.742261673
+82603e9fcf73eec47f912c5b5f99912e	Unassigned	0.790492365
+b9e377a7b8b99c5bd2767b37c4b2b843	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Schaedlerella; s__Schaedlerella sp000403295	0.80127199
+007f673b27ba0f23ee9fa3e740ffb2c8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.993283691
+9905aea9ffe280f743905dfd36fdc46b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.899078665
+932dada6e857129592e53a3fa08ce352	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.76605594
+c2ecaf4b96a5035cc79eda9b5105de05	d__Bacteria	0.947670499
+7761bc3f5c27d84012249a4592ddce23	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter sp009936055	0.98577359
+7766b5a9ea153618b1d8314e69bb6388	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999994523
+3a957d0de08196873f748e274f738aa3	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Rikenellaceae; g__Alistipes_A_871400; s__Alistipes_A_871400 sp002362235	0.997959814
+266a71c39a32fd447a2c3d8177ccff00	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.777229062
+12a780acb6a7ce66d727fead1b6fb539	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.99464831
+bec5b3b998d619eab58c27c2cf0655cc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__COE1; s__COE1 sp000403215	0.998129726
+36c59e765a24e3f39550c045785b416a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__	0.861041808
+5193a5fd3590235d377666f71b1c3c04	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999226599
+d4a6803309e4a149048032a1d811ea15	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.9846728
+e09c67a02022afab250bd95efd689360	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-485	0.862538395
+cd608f505b9753ac2f9130f6ada97bd5	d__Bacteria	0.983917288
+808e8a556fac57e1b0b5b63fac783a74	d__Bacteria	0.996126162
+929b2092c77cc20ebdb107c8942a7e12	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.919142932
+6e4ba790976e26658997202a6dd36024	d__Bacteria	0.991475984
+4a48607009ce6155d0fc474f8ff65c35	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.995039681
+6cc61846abc47ebe301fc85049911ce3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.907335505
+3d1d62907a512b64b803db8ecc0b668e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.968456217
+d5027f0fdc72ba5ccf9864a8eb6bb9d2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.773792187
+ffb9621357e47876b377ec4a03d50791	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__COE1; s__COE1 sp000403335	0.999281304
+106ad9fbfee07a611639aaa86883b5de	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-485; s__CAG-485 sp002493045	0.999770403
+90f505cea614e8f210c67602f1ba71af	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.857899092
+d03fef049d2f0370c28b436df1f7cb89	d__Bacteria; p__Deferribacterota; c__Deferribacteres; o__Deferribacterales; f__Mucispirillaceae; g__Mucispirillum; s__Mucispirillum schaedleri	0.999992963
+41407984766dadc2ac68968652763613	Unassigned	0.812148282
+ebd71c44d95f6487a8dc7e74345c396f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.977515477
+80e2aaabf7f1fc4dc16651008e30a726	Unassigned	0.771966542
+84214fee8bfe695a2fc8f2d1c8865266	d__Bacteria	0.986016599
+1ccb97492f82235d736a5a67e732571e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.990333151
+5f3858e50e59415743e625e4ac6fc2d6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__UBA3282; s__UBA3282 sp003611805	0.891430809
+fc95a3634cebe8152513693203523b17	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_F; s__Eubacterium_F sp003491505	0.744825151
+50d548d5581b802a1c9d9257cc2c27e8	d__Bacteria	0.962885654
+aa919fa0fde2e3624665e6781ea5e2fe	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.997817945
+fc89621b908e283c6598f8687bb70464	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Clostridium_Q_134526; s__Clostridium_Q_134526 sp009911305	0.978394422
+994f2804d287994054586616aee50463	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.998819648
+5370e2542255f75b8c55569d5419e381	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__UBA3263; s__UBA3263 sp001689615	0.997355058
+2ba4379864163ff4fed41ac67a63d3ad	Unassigned	0.795549215
+b9ded02c8555dd1c411bfe953ef077da	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Caproicibacterium; s__	0.961762821
+1df663577ba5b84d281009126349a79c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__CAG-83; s__CAG-83 sp000431575	0.828347648
+1f1c148c1b26ca8ce5d20aa6b2b68e5e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.998676699
+1784974190c7d6bf82a75b8ec4b6a6cb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.906231973
+7353f3f3e5743dd709bb95fd7029a5cd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.995492153
+dc3bb78745b5b16c491f235b3dce46b7	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella dubosii	0.999875337
+e93468b3b31763bbb652fc92e52bd23a	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__UBA2730; s__UBA2730 sp900320505	0.999903848
+f005807a9cfdcebefc29f852cdda93b2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__CAG-917; g__CAG-475; s__CAG-475 sp900548005	0.999175297
+3f208de0671e7981623dec0e1618e679	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.963283756
+adde380e88e05554390bd78ed9c00a24	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.975656427
+23b88292f80fd6bceff70b4fedae6f78	d__Bacteria	0.993699131
+5c79b6cc95263ac17fb1a6cc654bf37c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.97481925
+d34035eda0f44350ef73b0ab015ad37e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__CAG-269 sp000431335	0.788335868
+90e0787b3ea3ba286680640f314f7853	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__MD308; s__	0.750417716
+8398eef3be9d92016f4110616e4507df	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.99597899
+ae6f4098381a091fbf34fbef98fa6039	d__Bacteria	0.998331028
+ebf8b3ed49c721da26a62f03648dda66	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Evtepia; s__	0.882577542
+27f1c5e9f04a58a508d6bea8493ca66e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.802277157
+e6e7bcbfd7f07c82e906984d9ab3a006	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__COE1; s__COE1 sp000403335	0.998304634
+9974e579d5f70e05a978d16c88f6cd51	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales	0.730764365
+5a1353b42db0478aef2e255f3f2d3f0b	d__Bacteria	0.947045522
+1a5dec12841a76f45e3bd5996a005185	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.948973458
+4e4dfdf32d4805fa114d897345413374	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_F	0.844929184
+181e3d94800f692f10c74ecb3daf7c2d	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.750694743
+d2916c1e3e910aebc28f5239ac8f5c99	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.944293793
+c81e84e4e9bf1a930d841c1fc11fb2ac	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Sporofaciens	0.820767199
+9fcf074c3ed22692ee4caa7e4a98cbd2	Unassigned	0.793766348
+b02e4804b0e947592aeb4135d7a1a9f1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_F; s__Eubacterium_F sp000687695	0.815930545
+b32941682cfae09e9c055f6c114f939e	d__Bacteria	0.968735399
+94661136087dbe51774553ff3b1d15be	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Lacrimispora	0.86709199
+637e37c9f7b73912fe163ff24106311f	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__QWKK01	0.887822533
+f75ceab12396aef13c07ec424b5b3314	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae	0.999970225
+38d5c3ba561a719ed2cc5c1ca24dda8a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.937729769
+e65d8f5dfbe3c5e9c00fd4d9bea972a7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.998256197
+0d81a641c75ddb6187b8bf7ed9060e0c	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.907042022
+c1c157924f5ad8010a8f8c016320eaa5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.808361814
+af1ff087813c62b86e3d3cf7660bff3a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.993071434
+4af35365ab366d09088721a5504e145f	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Bacillales_A; f__Planococcaceae; g__Sporosarcina	0.958099542
+edf3ba56e3bd97e749111f5a58528ca8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Anaerovoracaceae; g__Emergencia; s__Emergencia sp009935805	0.887240781
+9ad53283a35b1e603843b5a328cc858b	d__Bacteria	0.994602649
+a1fd00e2a7c4789b74e65f94661ad2de	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.94798873
+a233372e4f5e4f7f671ea5eff83ef5c4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Anaerotruncus; s__Anaerotruncus sp000403395	0.999987853
+83d9980177aa8b360ba3abb0d58fe3a8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.743031741
+6fe52e6d18f8174ac22fa5271290726e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.892143011
+b70a7d724f81189b2b4822e7dc6ff62e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.894643436
+85d9de32b3894608250af67f125eb2fd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999746143
+d5f705c6c86ebcd90a4d4fcdef84b78b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-793; s__	0.999227308
+aef0ca23f6932be61d3cb2ffbfe9fbcc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.96390565
+bbce12221d4298d33e8dd761c03aee65	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__CAG-269 sp000431335	0.899093839
+566a4c928b8f49387a0237a51514e0d3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Sporofaciens; s__	0.981504784
+24ca7fe583b214ec431ae98c5d3e4082	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.798500489
+205f8bd6b1f865f707503c52dd3e09ba	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__UBA1381; f__UBA1381; g__CAG-41; s__CAG-41 sp001941225	0.972621652
+b65756e4edc35497a1aa3d45a9b91bbd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.997640056
+84de352e09b8c6971868aef2a4d25a63	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Schaedlerella; s__Schaedlerella arabinosiphila	0.999340577
+41a828f8862f5f2121985ab0587861a5	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__Adlercreutzia_404199	0.987196808
+60b327ae2142c051edb585feaad7585d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Schaedlerella; s__	0.741507519
+ca86a3165ab0cc7906fd6d3438f135ef	d__Bacteria	0.943066624
+3fc1b35fcf2ce30eaadbc5b74e241ea0	d__Bacteria	0.963302712
+ed8648a8af00812a13573c0484e0f847	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660	0.815329266
+ac955e52dcb21334eaea9d676d07765e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.835926043
+4d25f50fc5fae6cb14b8aa5024ca8d29	d__Bacteria	0.98524235
+daece384dfab2b7ad49b5447f2df765a	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__Scybalousia; s__Scybalousia sp900543675	0.986568765
+56ae6fbcd0cdefb81a5379140c39d71b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999860821
+c901556148a863b1db0263da8f090736	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Lawsonibacter	0.926263535
+a394eea796d241c4696f51d0a9701ed3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2; s__14-2 sp000403315	0.99139056
+cb932531af546ec8e40dc4c7f894382b	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__Faecimonas; s__	0.989285617
+40e75743edb32dc4c7e7839657e04bf8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__CAG-272; g__Avispirillum; s__Avispirillum sp011957885	0.994874663
+b4f81d9f370a1dd8bed918f2c7504ca8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales	0.940570225
+39accfb9e2ab1dd1127f51b85cbccea7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__CAG-83	0.877890523
+86cc95a164f53aec8ef111faf8832130	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae	0.74468009
+51e8ca87522777dd9211bf87e8f7a7f9	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.997562192
+44ee9540065660fe9a4addaeeaf57365	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.953592198
+77373a441dfef9c45fe6d99a76e862a2	Unassigned	0.800360634
+30b0bf72924489e65f6b228aa7b9b355	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.952295863
+44a872a23bdc91aee4f6250657497eba	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.921589797
+e99301f96b0c1c1c1cedde61f4aaee25	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.76662563
+197bab20f0c33f271b9e9974425f2385	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.991123175
+38128a7532f3c5778a831c3d2250b9f1	d__Bacteria	0.980618635
+f721416187ee71b323377b7cb3150205	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.995191569
+8efef3f5fc47e43bf480f3909e2baac9	Unassigned	0.812208003
+5890d5370e00326fd2958dcfbbceec40	Unassigned	0.84727791
+f8ef26564747021395b98fce49493fb1	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Coprobacillaceae; g__; s__	0.926114856
+97387e0f09843c088e0025ad9b10ceb1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999677627
+65a46009c0d4fbf533485adaaa933446	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.992284712
+0b9d5b5b1cc33582f808d2aedb17bc01	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.98648922
+9a88ce0216bba89712bda49e5f313990	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.758030779
+fc285e4e45ffa56d5114cc56bdb0bffa	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.90633473
+e83cb5ad376c2e8422ad4d594589c3f7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__UBA5905; s__UBA5905 sp002437905	0.927586638
+a074415aae50ad5161d574f1b0137960	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.855883169
+f642cab9c5b8c1d4b0cd8ae17cbe8b1c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.994716464
+85c8372d412a8e5b4e5ddfde2708403b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.998917902
+263ba7c9a421d647ae8e0e37e2fbc308	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.983594261
+58a02d130021766372dc96dbb85638e4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.853750671
+5b54b7d7257fbaf47b1a9148d906b62a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.984579611
+905a922504acef84c6e15582acb71ed9	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.99669563
+b7d061ecc033f24442b99aad84712364	Unassigned	0.81213232
+f147babc92eefe2e929912f57e2d1fb0	Unassigned	0.791184817
+3d6ae0ba188957a374a1c6673cab638e	d__Bacteria	0.985076553
+52e22274671d871185fa59d4c188d901	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter sp009936055	0.998671869
+bf74ef157bd8580ef7e2e2493be8f806	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.918404512
+fa45a989eb9bcd6ebcd6fcf667746245	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.787698829
+90e1689186ab7fa2714e9aeba2fe623a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.998911596
+1734fbe2c9c170c1883ec786d15dbee1	d__Bacteria; p__Patescibacteria; c__Saccharimonadia; o__Saccharimonadales; f__Nanosyncoccaceae; g__Nanosyncoccus; s__Nanosyncoccus sp003979185	0.998960474
+2bbee97139b8974781ac99a409a22ede	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__1XD42-69; s__1XD42-69 sp009911505	0.999997184
+2589060a888c1a9b7c1290f252904b83	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.966759133
+e6391c385ef46af84fe74ecec1ad9fad	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.975829804
+1c1063abed139ba2177359bef4d989cc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__CAG-791; s__CAG-791 sp900317475	0.75039731
+9b03c54c86aabf8317fb59023ae7c57d	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-1031; s__CAG-1031 sp000431215	0.975925189
+dc7f862bba0d50b6f529cd2599697b64	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.949963698
+cdd1c91f923195ffa8aeba75f3956539	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Butyricicoccaceae; g__Pseudobutyricicoccus; s__	0.706229631
+b7248517979960aee77e6c846bc55ae5	Unassigned	0.824433273
+417a6ce2cdbd7feeb8feb62d5c68477b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.945781513
+370b8ab29e879e42dfad72bcafb1ceef	d__Bacteria	0.995870851
+767b293fd61b3c1c4afa4236198a12d4	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-485; s__CAG-485 sp900547755	0.998871252
+9796913f3acc65c6be74dc53a3d659ac	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae	0.909504719
+088a0a2265683e11f072baaf93e1d49b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.943276908
+ff0cee04c926239c36cc0b27e2cde550	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660	0.929657343
+607f77a6895072728df1f32b3ae612c8	d__Bacteria	0.986700033
+c1ef884d09cbaab7400c1e2833aac8b0	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae; g__Anaerotignum_189125; s__Anaerotignum lactatifermentans	0.969279197
+c79500d7c32eadd26acac653f56b57bc	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae	0.8533364
+b90397f6419ae7b8bf2e8ad6d31f2f0b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.975092257
+75bf15884b50066879acd2bdc4b9c042	d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria	0.874068731
+6b6024e7ddcd7a3c1cfa788b2a5d1ebd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Schaedlerella	0.997077412
+6637bf27a35877ae8b38a0a96126cd4d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter timonensis	0.711193206
+fec2f8f6400c0b37da54bde4c556eb4b	d__Bacteria	0.998858315
+07d9213a539abfdc14a55113f4c0fdd1	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Atopobiaceae; g__NM07-P-09; s__NM07-P-09 sp004793665	0.999529578
+97b000492a4b1dcbcf95a68ae275c430	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales	0.822422266
+850caf5bdcaf1bc9691e5d5235b9b443	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.702201388
+ecd91a708517cb4f27b640d92b91f46a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.998784711
+398a04cddc7b5bf711850a21fdff9da7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.765256313
+05eb154c28b16fb5df04983c93704d23	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999180961
+c370367e8f722acfb699559daf4cc151	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.939557292
+7ef6fe62f4c320a5b311fe1b2529be2a	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella freteri	0.999911862
+43cc9f8c920e8e00ece3addc91dc8738	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999560216
+046970a2f9602c12ab08b68ade18b6c0	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.91051096
+6ecb8edacd426bde7e2e00526e167c00	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales	0.712474761
+e5964e6d78f28f8206f9f3cebea094a6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.982782263
+ddaf64436aae09cabd6ad86594f181e9	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.89081426
+a5ac15eab0b8b7a2236fbad3fc1963f3	d__Bacteria	0.934214197
+121b2da888122fcc3b6bba99d64e8b60	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__CAG-314; g__CAG-314; s__CAG-314 sp900551395	0.998745966
+c4185302c126876c55b9e3d63e987a4e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Anaerovoracaceae	0.986968317
+daf02a2d27555629d3880f4df4990e13	d__Bacteria	0.960057322
+53f17df8b602687d515fc571dd87127e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_F; s__Eubacterium_F sp000687695	0.878132516
+d79eb1fb7cda321fc2fa05787045852a	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae	0.781497992
+a9c904817c23339c6112a3515869b1a4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999562009
+3c2116db38de8fef069e088bcd0d1b14	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__Coprosoma; s__Coprosoma sp000432855	0.992902562
+11725ebe94d15eb0a9bacefd92835328	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Eubacterium_R; s__Eubacterium_R faecavium	0.885763381
+7fbaff1d2d066c9eb8bd262edc0cb511	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.997827048
+eefe13cf9465a5e772f160398c9c2c61	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.982311722
+7bd121c26f101a9ee5ec5635c629cbf5	Unassigned	0.794706664
+704617dea8ddf6a6ddf34454ac74c4a1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-793; s__	0.999684759
+d78e080ec1f53f486a497ec13e47c269	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__; s__	0.723462524
+a4920451ea71610ccf1ff649107c77ad	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.853668607
+47f735f84ab7630fc0052848b8c2232e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.992505486
+d7dc55c2a8d8bbd819b9120c8bedeb36	Unassigned	0.829642464
+91c5f16eb717c34af02657842d55440b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Clostridiales; f__Clostridiaceae_222000; g__Clostridium_T	0.904474471
+a476e7f911110a7027680babdd130f1b	Unassigned	0.798277863
+0b143dbe6b4f02eaa116eca89ce3c177	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__UMGS1994; s__UMGS1994 sp900553945	0.997573287
+9fb71f6ac43f39f84fe930dfb7d702ef	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.994283114
+d180550a078c72ada6df6102d6ebd87f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__UBA946; s__	0.999431667
+172cb20961628ec45616c5246e465b2b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Sporofaciens; s__Sporofaciens musculi	0.995193099
+a0159257dc86663aef077bea237671ab	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.76088236
+bed505da7e4a9a98f1d1bf4dba8eebb8	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae	0.971195323
+4424a1c5e6e50e3843b2648975a62870	d__Bacteria	0.993743374
+d1e1de789554183eba1f737de109e824	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.848972696
+cfbba06df01595b5d6e73e0905565f63	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.99523539
+3ef059a5dd56397df7ac54fa8ff535da	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter muris	0.970238497
+dc51bb1a7ef65508f5b84800c84def1e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.850471129
+0116c8f56cd63dfe0fe7e804f2651f4b	d__Bacteria	0.969022337
+a15d5243a37139822bec65c85cc5a57d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__UBA1417; s__	0.75959779
+22555292ab48e07d44aef99dd00b2069	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__COE1; s__COE1 sp000403215	0.997307242
+f5ae28174a85be8b690cedf87acb3e7e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.713267503
+cf976625f48dec5acec9717015b1d065	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Solibaculum; s__	0.999812639
+3982d64c847b8b59a4f8b1cdfceed0d3	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__UBA2730; s__UBA2730 sp900320505	0.912052663
+2fa30eb2254831bd4495f79b9e06ec60	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.967260698
+03c585a0afabbf6997fc0b8dcbbb37b8	d__Bacteria	0.990028162
+2ae5464d0059edfdf28fc9354947e5c2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.994419646
+e8dbed567d98f34585f7028148a3b83b	Unassigned	0.771625346
+5f6dd6b69470ea72e6c02b4f8090e1d6	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.877805223
+194c6e8d0d78a4bf6763e1facf3689ad	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__	0.975351075
+0fbe6c8944178bb316c1be15d00bbc95	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter sp009936055	0.983566466
+b8596ee8bff93ffc69a02eccb69139b4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.735885031
+b88e7d0f3db7bf86f4d5cadbd17a05d7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.944818608
+e0703b3fae0f9c5f747538c6ea1d4dd3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.845543999
+c6471aa4b054520e2170d2d10b340f60	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Ruminiclostridium_E; s__Ruminiclostridium_E siraeum	0.995963753
+9d1782cf979c1137ae7d1fa0e9340dea	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.992720593
+9fec96f4fc4791bec5386a071e900eb3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.915177371
+141d32979693e90ed65095cb661ae1ea	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Clostridium_Q_134526; s__	0.998981261
+db032e386ec043a3cfa2cbd6fb8e6423	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Merdibacter; s__	0.994532178
+7aefbea59e1847ca66b68c06a22f9fcf	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__UBA2730; s__UBA2730 sp900320505	0.999502397
+5760e0188d3e03d7620490c28bf604d1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Porcincola; s__	0.874632872
+1eaf20541a1167344b2c030f2a794d83	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Extibacter; s__Extibacter muris	0.885281302
+99409ba78b703ded213b6aa61949251f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__UBA1381; f__UBA1381; g__CAG-41; s__CAG-41 sp001941225	0.855160765
+dcf78ef46dec1a3d0a634057f66eca99	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999366397
+6f78ad1b5c759b8c62bde9e94106f213	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.997286873
+57890f7cb31d719b49360750df755ddd	d__Bacteria	0.98725559
+4ad8362ff652f8a111c06c852922dd49	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.987167249
+518424ad2e5d6091fcf7acd6a1f39947	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.993908179
+16fc2bb84044c5dc7ae9c6e014b574e4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__CAG-272; g__Avispirillum; s__Avispirillum sp011957885	0.992429816
+d4cbb72485d7edd8f30efe0e3392a7b3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.716975991
+3010022e5ce14e322faa799049050a36	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.941372275
+7a0eccf6596f99cb5677be63a64e5abe	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.73994723
+e300b3367a565fab5576527d9fa53bc6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.94139953
+0f48aa454fe04e5a243011ff0fd1d54d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Eubacteriales_258471; f__Anaerofustaceae; g__Anaerofustis	0.992123386
+50b12cbfd286368c323d0f8af72552ca	d__Bacteria	0.996613169
+637805ad1719b7a335bf048f1f6507bc	d__Bacteria	0.994289294
+988de1252272cf7771c16eff2d7626b7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Eubacteriales_45227; f__Oscillospiraceae_45227; g__Ructibacterium; s__	0.919591183
+a2913221a1a92319e1153d161f4e7634	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.971592053
+c6bb8e9b8d6a17afae5686f9946e9e4c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.995664383
+6d2f0c4828148a133a422c39ff4fd906	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.998508949
+481133f88f5f594d4dc6642a7cd2d6a3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.790983863
+748106259a6f1727d77392b6926bdfab	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__Merdicola; s__	0.863259851
+ca0864dfce7e3cb2d14a7d01798d9306	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.993015472
+208870da7af06de49cf7a188c08c7df9	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.94342154
+feaf4f00774ef5e8796ad644e5287210	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae; g__Anaerotignum_189163; s__	0.811352647
+2ec9c65f8864736ea1c1d7306e9c5e0b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Anaerotruncus; s__Anaerotruncus sp003612625	0.853575528
+51b54c02e93eaecfc3e3f2530e7e466d	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__UBA9715; s__UBA9715 sp902788545	0.803010933
+7b66cdc180f074627f4c6339b50e9145	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.97973748
+c837a2de76b22713517412aeff84e658	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Acutalibacter; s__Acutalibacter muris	0.98939333
+d59f7ea0d2f61c50501b14180fa3f4b4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Lawsonibacter; s__Lawsonibacter sp000492175	0.919484687
+29296dc9f134a24f8a73895bbf4b916e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999644326
+171116278216cbafa2c679d2518c2bc2	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Bacillales_A; f__Planococcaceae; g__Sporosarcina	0.859460385
+bd5358871c72131e28a9f0ede7bd443b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.933081771
+49c192db433b17b19a5430ab42e23311	Unassigned	0.790640774
+691f536f251659e0be730209fc11f5ca	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999539059
+6398888928ad4b14cbc58bf0e6158dbc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.995785428
+42f0d46fcbb117d9980c18c9b072fc96	d__Bacteria	0.995466265
+595d6e40797d9c2830b0868e4e6968d2	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__UBA9715; s__UBA9715 sp902788545	0.93026996
+81cc271250e5cf004d512880599a82d6	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660	0.98750034
+a81ceddd801d47c5ae3a9eeef453759b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.87883149
+604a23472aa0fbc8df06dbc30a270213	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Ruthenibacterium; s__Ruthenibacterium lactatiformans	0.991466289
+c5bb54bcd6b08be96dddf54a859d83a7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.99426184
+78e431fead7b39e9d3ef7892aee181b1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales	0.738388771
+12b80a134b803cbc3a45e174f8539a3c	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__UBA7173; s__UBA7173 sp900540205	0.945092625
+11a081a657cf4e6a67019541fdfc25c1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2; s__14-2 sp000403315	0.995867231
+c32e779bc2de6d22986099fdd3ebd0b2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.84550473
+ed5da3cfa0006a41456e90442481d65a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.969426853
+97fc02f258d30a7a6b322a5ef5c82bf6	d__Bacteria	0.94247144
+c1d2126f1acaafeef00c57a196a898f7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.772974148
+c2ecb7d0d2bf77446d5e2715b20fdcc4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.959405572
+e1175feb1cd31fe827ce6742060461cf	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Luxibacter; s__	0.90807951
+223ca97936cadbff6a43d057b05b6798	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.762850717
+12e77d9a260d13bbab087e3215e1c4ef	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.862783862
+377b4ae78f4efb46a13e175c9049b425	d__Bacteria	0.995760007
+1de676b51380d8378b4a7f8ca1eed95e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.755024986
+3e75637b51a7258e55de436a1e641aff	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.734129188
+92f861038594d8bcb9c9b1ee084a3b88	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.980453332
+bd256e7207350bd5f0067de1f0e0e7a6	d__Bacteria	0.988189111
+ce51e0e590a12c7e5104fb68aa5e0155	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__C-19; s__	0.999647939
+0fc841331448b563b5412d424c3bbb49	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.805395033
+231f67b3a2a47cc49e91f566ef042001	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.986320656
+6641fdd61ce5a8135d6a267ab1b168b8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__QAMM01; s__	0.733401073
+6bde24d0a749c759e15dec739b896981	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Butyribacter; s__Butyribacter sp003612285	0.831258642
+310480d980b83413bbc3f46f172acb66	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.901516956
+3cc98fab9d72d7be62f4876b6bc8f3e5	d__Bacteria	0.970990735
+8c67d16dfca8f414c6729c00c4009514	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae; g__Coprocola; s__	0.91410082
+0568896623e51c0067e4d1ee05c27b96	d__Bacteria	0.99750831
+4d90c6e777f7bbb634fe56cd1a409926	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.92656354
+125a594341cdb3bd15e919fbdfbf78c7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Anaerovoracaceae; g__RUG11894; s__	0.871921943
+ff2eb596b459349981108c44b7822373	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.987023584
+b69339ec917409df1fdfabd7f055780e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999639874
+aefdbf9b1a6a4c7e9b9e36013147131a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Schaedlerella; s__Schaedlerella sp000403295	0.998620454
+aafab5a9a1be0e02dead0c3c7e9315bb	d__Bacteria	0.995843549
+b5a2a9b493b4654c323fe2bd58cfceb4	d__Bacteria	0.978204783
+7b6d74a3998ab7446b3054ba5cf18559	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.986299373
+29dd3963293035aecb29d15a811a041a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.951883781
+683dbecf859311a3f1c4dfa3ef647901	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.74893093
+94a6596737aae54a15bf89be48734851	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Evtepia	0.982895969
+768130d876c6887ab3fd1c201101cbd5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Copromonas; s__	0.900532524
+6d9a2b7baddfe8bbf2a8bda183876e1b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.976371046
+2118b718e47f3d54265ed53eae156d3f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__CAG-269 sp000431335	0.700991493
+fdedd4ee6057013cfc6dfabfec49e401	d__Bacteria	0.972161684
+560faf19c437b7c97e5ab8343c8fa318	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.984319461
+3fa655556a29e54447393b60c0143f42	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae	0.864569203
+330c2995eba88ade35169c3f33594cb8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.917518337
+be895fdbf9a43364981b64adc4a3188a	d__Bacteria	0.99002814
+e037e6d4a4d5aeaef446295662ab543b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales	0.770627754
+74b1cdda795b8bab29a467da492ba66e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.764697453
+d9dd7430f7a87b774f05fb79fbedea94	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__CAG-628; s__CAG-628 sp003524085	0.999706111
+69f77004314d74c17312cb45d9cee6b4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.708418047
+d6df977dbfb62a588b0ea889344e3387	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999066164
+3e2b3ab1d8a4054ee2610cd86870a99c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae; g__Coprocola; s__Coprocola sp000364165	0.999198521
+6cfb05d7cece620c942db6fd43ec143f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Paralachnospira; s__Paralachnospira sp902363445	0.995500059
+e5f8b4b30b95d57ebc52a185cf642d53	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.956231548
+05f661453a617c9e05280e5631a4dcfc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.842160685
+e9b99e3fecbd9c59ec2c9a0d14b02680	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Lacrimispora	0.896693594
+2e67f9dd032c67de8c3b20d2c8814968	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.996290556
+dabb6936127afcd1cbd166dca121b84e	Unassigned	0.774083322
+9cdd72e081359745135001a36bd6c5cd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.957100312
+b77940356e3864a1d2d94745df14c355	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.99419103
+3fb6e3e5f54fd2d5d54192f8ac1d2607	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Paralachnospira; s__Paralachnospira sp902363445	0.960880243
+9206713dba3e706168053d0f1b049ed2	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.789857039
+7a38a4b1e4259da373295484154771d3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales	0.706103405
+8c17ef5554c14ae017a53d4561accfcb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.981849959
+30877e4449df1e4140671913f28f35c6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.850088372
+1031148257dd9fdc9b2b1080504b8717	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__	0.971807156
+1d0c23d446128c241aa6009af08fd493	d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__RF32; f__CAG-239; g__Scatocola; s__Scatocola faecipullorum	0.942729415
+c85a751f3ad7948fc2648cb9ce0c3e5e	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660	0.999649516
+ae8172d8a2e99a982c5bd2fcbd2f188f	d__Bacteria	0.995297998
+4aeec16ca4305fd5b28c15d12967b45e	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Bacillales_A; f__Planococcaceae; g__Sporosarcina	0.967095679
+22251733b480f1f9673a6dc2d922965c	d__Bacteria	0.977939562
+1044469cd5b9bca6a0e6a2aeca2fa869	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__UBA7173; s__UBA7173 sp002491305	0.999938856
+ff8a83577bdb69f916f1b89307ef133d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.791527363
+5ae868708e1a94ea810bd5456c445ed4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.976216936
+b87eef6b96d66d7185b54065ac911955	Unassigned	0.806168971
+0de133c572473e605299f795577b3af4	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__C-19; s__C-19 sp009917405	0.982709873
+63608fed525bba67ac737a9867ea0e7c	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales_595427; f__Burkholderiaceae_A_595427; g__Parasutterella; s__Parasutterella sp009767915	0.999095917
+0dabcce3d5ec2695e8675a45f0c8359d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.940917463
+e03ae1cc43b0f3a81c45ebd6108c0338	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.746984132
+15d513035dba8f6d759b6cf969b2a820	d__Bacteria; p__Firmicutes_D; c__Bacilli	0.998860765
+00139401e2e061570d7c7692cabcab9f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__1XD42-69; s__1XD42-69 sp003612565	0.858723932
+aaf9f03e911086b0af705017981ff083	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__CAG-628; s__CAG-628 sp003524085	0.999716131
+6479d26e1d9d1b8a2da262a89cb852a2	d__Bacteria; p__Patescibacteria; c__Saccharimonadia; o__Saccharimonadales; f__Nanosyncoccaceae; g__Nanosyncoccus; s__Nanosyncoccus sp003979185	0.999358541
+9faba9f4ab0aa98641aee0fc2ca5b038	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae; g__Anaerotignum_189125; s__Anaerotignum lactatifermentans	0.933061248
+8ef49e37e4f62415bdbd87ac32b5cd69	Unassigned	0.825881687
+4b94d04546f25909f8f6dd490be9dbab	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.830722035
+bdafadcc3819e8a6940b02af3cf4e6e3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.873495535
+2cbb418f948d3ecf83d21483369b2c86	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.925843492
+61d5b5a0855c0a236de44240af35baac	d__Bacteria	0.98878232
+1e049c0eebe8139d65f806cc168fee0c	d__Bacteria; p__Fusobacteriota; c__Fusobacteriia; o__Fusobacteriales_993777; f__Leptotrichiaceae; g__Sneathia; s__Sneathia vaginalis	0.997915823
+971a51cd891cb7f877938aa2ac9b55f6	Unassigned	0.804329556
+48eeed0ffbeb2f6e3e993f36b9e676bd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2; s__14-2 sp000403315	0.992762448
+fb73e59782a8e4899ff07301fd683d55	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__RUG12438; s__RUG12438 sp902801685	0.818726949
+7e8b65f7bf509a6aef1a86db507ab3f2	d__Bacteria; p__Proteobacteria	0.829413364
+c34444507caf3c14e3fb19a982cfa19f	d__Bacteria	0.983107631
+2a09bea6cc0b32494b697b406ee2684e	Unassigned	0.787481486
+7a8c81a09893d2c0cbecbf8b12431d2c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__CAG-317_143701; s__CAG-317 sp011960265	0.711774456
+841aff13036e0af5aaa5df4f9536c789	d__Bacteria	0.991208219
+c76a14b4da2f24b421440ce15e195da5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__MD308; s__MD308 sp000403475	0.939964428
+c7d9df97ebd53b135b3b6ef2cb49bc0f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Butyricicoccaceae; g__Butyricicoccus_A_77030; s__Butyricicoccus_A_77030 pullicaecorum	0.850691579
+032bac5babf81afbb045486fdbba92b6	Unassigned	0.784464385
+4fb3d1441e647ef81168d19b28113045	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.991964836
+7e3e730724fd466fc7b7b7cd7ff30bde	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.919063252
+e4fc4756098eb01c19b55e69f59ee487	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Anaerovoracaceae	0.990578008
+437c7562bf57860677a62499c47f77d7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.955462471
+00f57f48f2eec01a22c50b1f39202bb6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.986395709
+90477c9c515476c3b530a1dd45775b82	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__RUG12438	0.71384396
+6be47ed096fc534ead8733e29478300f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.943000273
+5e7d75ca35d47cc31b0e3f8c3ba25c38	Unassigned	0.795787459
+abcd1f521d258d0111d35e5eeb3f0ff6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2	0.938294033
+e8a1e19982dec52e4c59be7118e5f6c1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.986876187
+4a3650295089f4e7010695d0df69763c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__14-2; s__14-2 sp000403315	0.999155209
+dd3b7e386579a03c7707464f5f8ba68c	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.960747322
+c9967dc5519d79877cb0418c25514d98	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Staphylococcales; f__Salinicoccaceae; g__Jeotgalicoccus_A_310962	0.990187862
+4a95be3fce553107db425e64870084c2	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Paramuribaculum; s__Paramuribaculum sp000431155	0.876645338
+11e5cff20b4ee386ed370d4fe4e37aea	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.832420418
+e5781e0ff0177d43dddc0b0de3fcdc98	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.926210895
+06664b8bca76361989c28bdd3cda8e28	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.969305297
+a979766c928e59c19dae783f5e834292	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.78355029
+a07171c46aac9907806b76459925647b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.992633101
+3c0adb7cead52d557129b25048079ceb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.985371283
+a6ebdb7ff0aabcd880f07df138681a7e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Ventrisoma; s__Ventrisoma faecale	0.713652152
+1c0dd00202742e5e2be2300a6f05b8c5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__CAG-56; s__CAG-56 sp004793585	0.87949905
+9ed1160b1af4851d5d6b91001ec3f18c	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.893651802
+d3d753c00daad884b8e50edc8caf063a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.977324244
+723656bae90c6d82f6695366e8186aae	d__Bacteria; p__Fusobacteriota; c__Fusobacteriia; o__Fusobacteriales_993777; f__Leptotrichiaceae; g__Sneathia; s__Sneathia sanguinegens	0.996206077
+30484361f35de045380e40ebe02c4e01	d__Bacteria	0.959837539
+0d024472b4b4e04d4bc9ec5da4b9be4f	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.967910296
+1d1f7021e5bc0954ab5d4e59a07a2e3e	Unassigned	0.802151523
+571e4ed8ea3c63ddb5b65365d3abac05	Unassigned	0.81028524
+0c65073484f58b0d6422ef3f9a1c7e1a	Unassigned	0.783097115
+0201e688f4448250cc4672727031effb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Clostridiales; f__Clostridiaceae_222000; g__Dwaynesavagella; s__Dwaynesavagella sp000270205	0.975537506
+9c19b79ecb24d28ed90a8bef018cc6fa	d__Bacteria	0.953280821
+f81f8cc364561aa8fed3864d3fa035c9	Unassigned	0.812774571
+125ba4f8f8e8c4b7700bcfbc33b9cb7b	Unassigned	0.815938511
+27a72522c8e920a05026e1f8edce4ef1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_J; s__Eubacterium_J plexicaudatum	0.996666516
+7f8b62be81d138bcb45c4ce523b445cf	Unassigned	0.803671603
+3178c75864496edb3e731c1f10d9755d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.99975605
+76bb1b7f31a55d0700f8eb69838e4867	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__Scybalousia; s__Scybalousia sp900543675	0.994288948
+b96b7202c286d82890c5ae6f4d27e758	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.99214171
+b0b7262e2f20d83627fc75fcc30069ec	d__Bacteria	0.896464995
+b66ca35e3692ef4ae2e15ea30dc6e7ea	Unassigned	0.797845079
+fba89424713b5d26c44d41b51b2c1fed	Unassigned	0.931044966
+b514c73800fba3312295f6df23934dde	d__Bacteria	0.995004032
+34e333c08fe7c98f6feccf8ce47dd628	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Christensenellaceae; g__Christensenella	0.934050879
+ad1f0d95e5892b0d1cbc351f9971013d	d__Bacteria; p__Firmicutes_D; c__Bacilli	0.996116991
+9459ca8d373018f4097ecebc7dd10206	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Anaerovoracaceae; g__Eubacterium_N; s__	0.996272768
+8970737e7afd921cb9ae5309419f7c24	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Solibaculum; s__	0.997075712
+7762162b9df7a554f83f9074274d6ceb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Lawsonibacter; s__Lawsonibacter butyricus	0.974060804
+894d885b19a8d2c919877cc24b84e2e7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.905945917
+2dfa34df207f3b384be7f5eb6c3ad9a3	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Finegoldia	0.999967183
+e2414baa74e653fe440ab45da1e6aaa5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae	0.995982654
+7b74b92626042c45c45916acc70f05a6	Unassigned	0.8142095
+f6ae0356deef316df4978795cd3e5aa3	Unassigned	0.824947417
+cff0640b3f32fc4c6a396dfff90cc27a	Unassigned	0.815737663
+184aacf05f49c04a8c0798f98e521010	d__Bacteria	0.978104079
+de7f077beddb89d310ce274a4d51e49d	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.998151944
+4ef075de2d6880a998965ce4050feeab	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Merdisoma; s__Merdisoma sp011959465	0.948982851
+1e952eecf1f8fa6ff14f8ab7f7767ead	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Kineothrix; s__Kineothrix sp000403275	0.873793853
+59498b20ead56c52735128bcdf87eac4	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508; g__CAG-269; s__	0.795947639
+d471e8a12317061fd5a5abcbcc088628	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__CAG-552; g__; s__	0.94673545
+c93e82d0918625ad1b92105adf560e95	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.960263228
+d294883e6e75144c97f95efb460e3825	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.992940332
+5532cf150847fcfd7dee372e4e7c43f4	Unassigned	0.797683111
+590211f832892348bcc7a6ebe26f00b7	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Anaerococcus	0.999997791
+9790ebfc348b285d5626988318cf9f4e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Anaerotignaceae	0.978639456
+0ba81eaef40f464f9cdcb791160b595f	d__Bacteria	0.993119402
+189d9f9f6bd3caedfa3328783c031cbc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Butyribacter	0.762770469
+60bf36c60a8ec1ad4ac771d53d013a79	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Clostridium_Q_134526; s__Clostridium_Q_134526 sp009911305	0.963561592
+1b8141575ef8772e7050c36aa65bfb4e	d__Bacteria; p__Actinobacteriota	0.704365469
+1c4f9e2a205045eb93e79e627ea6c8f1	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__; s__	0.986395646
+f452dce63321f9e4d590d453f3028e50	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__CAG-56; s__CAG-56 sp004793585	0.989931757
+f5436609b9e96af82b27388302e8cf4e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.999994932
+72a19063192de5af71bd8e58a4108f38	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.992512033
+39bd31039569d63c536a09bbd5b908e1	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.923600666
+a4bc2844366a392a24cdeafe05df6c5b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Anaerotruncus; s__Anaerotruncus colihominis	0.999947775
+4fb6793a0bcadd8fe0c5e0a766acdd45	Unassigned	0.76734746
+ce8c4f29304cbd8df6cca4cafb7ca3a2	d__Bacteria	0.994429959
+48faa2e13dfeab90a79cf0dc1da1ed08	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Lachnoclostridium_B; s__Lachnoclostridium_B sp000765215	0.727032442
+b6bf09cfbccfc4909b01c7bc694d9925	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660; g__Faecisoma; s__Faecisoma sp000432255	0.877384833
+5d22bcf53598ebd69538a4eecc29c397	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Enterenecus; s__Enterenecus sp004560375	0.833820943
+f1a31bce7fd5c5fed159b4d47b64b552	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__MD308; s__	0.780130444
+6d2f88a0e49c153330127c5116b22d61	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Eubacterium_J; s__Eubacterium_J plexicaudatum	0.709277735
+f87799fdf3ad19cb0f522af9d4a6c8e6	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.989266881
+d2720570455879ab61bbb3827081acdc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.991611927
+086d27695c2b861e2560dd11a605bacc	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.986978423
+5a540f38d95f28c2fb494371a4d4d201	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.858359036
+6208900c31dfdf428cb7b3b4dad1d08e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.975388697
+808795ed5166a6c92198b493a13ad7a4	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Bacteroidaceae; g__Phocaeicola_A_858004; s__Phocaeicola_A_858004 vulgatus	0.978240923
+016deec0f1530972d8e9e78c843db210	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.928623993
+4d0091273eae729d8578c45252b6086b	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales_660879; f__Moraxellaceae; g__Acinetobacter	0.999812298
+0b9b05b8db0064441373ecf8c09d2f43	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Mycoplasmatales; f__Mycoplasmoidaceae; g__Ureaplasma	0.999998363
+33c05c749fd81ef25c8a65d72fe3fafa	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.981697815
+0eaf34768d5f70d8f8bbc60bca444387	d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingobium_A_485959	0.883453405
+629257ea7afca06f941e45a048af0bf9	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales_660879; f__Moraxellaceae; g__Acinetobacter	0.999766641
+8aa9e2e8fa87150d30122d236666538f	d__Bacteria	0.996000107
+068e4fb252254790817563b2f1d7a4dc	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales_592522; f__Burkholderiaceae_A_592522	0.943182837
+5577d0915c24c16c05b2632f7a8d3725	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__D16-34; s__D16-34 sp009911635	0.9855773
+e33ad7660e9bc0014ebd89b0950586ce	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.996878706
+fa0416d8f2002e1460c80edf03ce43ea	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Peptostreptococcales; f__Anaerovoracaceae; g__; s__	0.709189733
+e7757a54d10a9e6c145dddf54b28de42	d__Bacteria	0.988078255
+698f66353031af91157445b368e0c430	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__TANB77; f__CAG-508	0.999725965
+271fd6e115da4ee6ad3a8c80953e90f0	d__Bacteria; p__Fusobacteriota; c__Fusobacteriia; o__Fusobacteriales_993521; f__Fusobacteriaceae_993521; g__Fusobacterium_C	0.999989339
+4cae64e0154636f09494bf33bd7bff57	Unassigned	0.810372049
+8ea4d4f545aaf1caf1ebe30ff9a3252b	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae	0.785747593
+df28911a74f09e93786149b1968a2c06	d__Bacteria	0.995793746
+5fa45d8af32b1ea645ef5ea8bde90c30	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Faecalibacterium	0.999743296
+742835e7146be2ef3bd45c66ac5d8051	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Anaerococcus; s__Anaerococcus lactolyticus	0.998701185
+176c170ae06264088eb56f5f5b11bdbd	d__Bacteria	0.974028762
+bf1b390559b69a7586d30e21e28a69ab	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__CAG-272; g__RUG13077; s__	0.778304205
+ce2e483e509cf563d3d919b56ed34360	d__Bacteria	0.906964853
+5b8e4bcae2b75c781abd171896f8a282	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.99124755
+e060e0a0e64fc38f2eaa18bd1e7f75cb	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Bacteroidaceae; g__Bacteroides_H; s__Bacteroides_H stercoris	0.989557291
+291434e30eff08bf46534bc7c9a25f23	Unassigned	0.812511119
+c9713e77b591575872556f18c6fd5fcf	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Paralachnospira; s__Paralachnospira sp902363445	0.99164546
+eec9c17844071ba5964eef1030833d6d	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__RF39; f__UBA660	0.918587312
+3af5d1f9dc881ab68d670d7fa7e8a449	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Mycoplasmatales; f__Metamycoplasmataceae; g__Mycoplasma_J_271960; s__Mycoplasma_J_271960 spermatophilum	0.956923175
+9f3fed0ac5d0058d6a64796229a01f0a	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales; f__Eggerthellaceae; g__Senegalimassilia	0.717962571
+77ec2444fa1edb193cb233ffd8d28c81	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales	0.720212614
+127deb1e7dfca581420a1bf14b51e591	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae	0.9008108
+91d979ce07d47a714e08cd05ea6aa574	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Porphyromonadaceae; g__Porphyromonas_A_859424; s__Porphyromonas_A_859424 uenonis	0.842065029
+82b5d183bace93eee7d21d2fbb464677	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Enterenecus; s__Enterenecus sp004560375	0.87892299
+1e6d785a3db5026d1bdf09a2cc2aa6ca	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Evtepia; s__	0.843129653
+3d42bd398b4cdff5648fbdb046166de5	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483	0.715783242
+19ca42371b3e00ae34cfabd83ea565cb	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Dorea_A; s__Dorea_A formicigenerans	0.729369107
+f6d2d699c16c509ee04bb2880dec668b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309	0.72384138
+0757ca78b44d4362b90455e193c0d0ca	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Marinilabiliaceae; g__JC017; s__JC017 sp004296775	0.979411876
+a190e02d0677c017c83664e1ad868330	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.997776974
+61a32d2fc0104ed5c6b1ab4192c475b8	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Oscillospiraceae_88309; g__Dysosmobacter; s__	0.704543118
+07c8bc83011041995408208112d1dc1c	d__Bacteria	0.839366126
+870a9695e16e32ec693d85229331d2f7	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales_A_737866; f__Enterobacteriaceae_A	0.99993293
+a429b6b4f709e409a0868ccb988aa61d	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Bacteroidaceae; g__Bacteroides_H	0.999479658
+ea28274b5ffe797dd3d4e20fd55a61f0	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Lactobacillales; f__Carnobacteriaceae; g__Atopostipes; s__Atopostipes suicloacalis	0.754224314
+96efbcb8045884521df4712575c50b37	d__Bacteria	0.999999965
+ae2a9010749204e6266544118914b411	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales_877923; f__Flavobacteriaceae	0.918784708
+28c5bec83204ec9cf9558d2e4c89947f	Unassigned	0.759028079
+4af40ffaabb443942eda8f7e2de3e10e	Unassigned	0.82516423
+c3a368be46a2f557406124bd8d400080	d__Bacteria	0.961068502
+9e76699fe63942541315e68fde54ba29	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Lachnospira	0.99811124
+4af6ccb92aec31fc388dd72c0b78e5a4	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Lactobacillales; f__Streptococcaceae; g__Lactococcus_A_346120	0.85742727
+7104c35f4c8cdb66d0e7409716f63479	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__VadinHA17_877549; g__SLNP01; s__SLNP01 sp007132995	0.723570232
+fd783e50a4dfe47ccdee3e30d227eb79	d__Bacteria	0.947350757
+8f33dde1ab15e6c35636279f2e69fa5f	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__Duncaniella; s__Duncaniella muris	0.798515783
+4f2f23c35b28d16e216b67a7d3001a94	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Christensenellales; f__Borkfalkiaceae; g__Borkfalkia; s__	0.928786625
+b9671ce564c365f9c2f5822390057c2b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae	0.984311624
+12b133fb9f43a13118a324d0156cbc88	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Muribaculaceae; g__CAG-485; s__CAG-485 sp900547755	0.778481274
+8909a4954bf0d9b89c9b4b123502993a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__Ruminococcus_E	0.9998524
+25b2aea8d32894a50122db44e82a4688	d__Bacteria	0.995476377
+93e988c2c4ed418ecba56f75f0e1035a	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Peptoniphilus_A	0.999990903
+e9d58c3fe9ead0bce18e0d3e27b6d629	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Bacteroidaceae; g__Prevotella; s__Prevotella disiens	0.911804846
+c9e4d4024e78550f20ba457b372e8b25	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Anaerococcus; s__Anaerococcus vaginalis	0.780962553
+20ce683cbfc35f6eab3e3b29c828823b	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae	0.891017831
+748e619a63f1c4a71a019d73a337a7e2	d__Bacteria	0.989510313
+122ec7888a99827e071355d08c7fc4e5	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Staphylococcales; f__Staphylococcaceae; g__Staphylococcus	0.988672869
+c04f17ca372c653f9cfa1949438cb6fb	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Faecalibaculum	0.998561217
+cd339c96deb2cc99b5d80748299b029d	d__Bacteria	0.967951241
+e2ba660ba4171a85782ef6dfc4f09a1e	Unassigned	0.806598517
+19733203c0dfeb9fa46455d4ecd5143e	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Merdibacter; s__	0.903709332
+d3ad3bbe38d4b6ff137e66afd1ee089a	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Porphyromonadaceae; g__Porphyromonas_A_859426; s__Porphyromonas_A_859426 somerae	0.999867598
+469830015db5bacbdd96f6231ac3a6e0	d__Bacteria	0.970810884
+4b1bf7e1ffbfade9b1c66b6c6dabf1d6	d__Bacteria; p__Cyanobacteria; c__Cyanobacteriia; o__Phormidesmiales; f__Phormidesmiaceae; g__Leptothoe; s__Leptothoe sp000482245	0.904311124
+7c47c10ac6728189339382a86d8c29d9	d__Bacteria	0.984965125
+48c20d9868899c5fe0527caf4c0478d4	d__Bacteria	0.945096784
+cc268f10a950daf7283f73ccecb64467	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales_660879; f__Moraxellaceae; g__Acinetobacter; s__Acinetobacter towneri_A	0.827746095
+0b1081a2c6d18eaeab463a2145ee79fe	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Mycoplasmatales; f__Metamycoplasmataceae; g__Metamycoplasma; s__Metamycoplasma hominis	0.997254372
+3ee2329ba99afad81c248078ab495ee6	d__Bacteria	0.998201096
+5eb7eb36a3fa2cd15fa90dc958ce1a3b	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales_877923; f__Flavobacteriaceae	0.99998895
+d547a889a36e7c7460efd0fd1adbe9fd	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Fenollaria; s__Fenollaria massiliensis	0.999805639
+fb95a36f65930cbb6731930638257324	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Acutalibacteraceae; g__UBA5905; s__UBA5905 sp002437905	0.858855958
+c95dedb4ccd737ffd3c2a3e62a16385c	d__Bacteria; p__Verrucomicrobiota; c__Verrucomicrobiae; o__Verrucomicrobiales; f__Akkermansiaceae; g__Akkermansia; s__Akkermansia muciniphila_D_776786	0.934147438
+4b15a4bebb6ea336b09bbffc585e875a	d__Bacteria	0.953049938
+678f68d0d86c362facdccc01a2563235	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Cytophagales; f__Cyclobacteriaceae_900466; g__Chryseolinea; s__Chryseolinea serpens	0.980631296
+ba4a3b19e665ddb526094ab71da82cb6	d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rs-D84_512864; f__Rs-D84; g__Enterousia	0.994019885
+44c01d2f2295d60a4f41538ad8590d37	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Fusicatenibacter; s__Fusicatenibacter saccharivorans	0.999787458
+b4dcc816b763b72ccafb90f4378a6a2e	d__Bacteria	0.996336215
+cf2e975e8090eebd8cd81519803317e5	d__Bacteria	0.899569295
+2b641b58a9a613c7207b45e8b47092a7	d__Bacteria; p__Firmicutes_D; c__Bacilli	0.800827229
+56b3e9f58f5d3f8ff161519f06667019	d__Bacteria; p__Verrucomicrobiota; c__Verrucomicrobiae; o__Chthoniobacterales; f__UBA10450	0.998339762
+3e966defc0b25919254f8d7aec594249	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Erysipelotrichales; f__Erysipelotrichaceae; g__Dubosiella; s__Dubosiella sp000403415	0.999379571
+c9a1174d4293d6a769c94b3140268978	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Tissierellales; f__Peptoniphilaceae; g__Helcococcus; s__Helcococcus massiliensis	0.99962321
+3bcfdced799374d33f5885efe9422a1e	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__UBA629; s__UBA629 sp005465875	0.795698037
+0a5d12e3962152c4256ed366703addee	d__Bacteria	0.970780453
+f479e384b5e35003a9a45f8499c928d4	d__Bacteria; p__Bacteroidota; c__Bacteroidia	0.935730426
+24ec94a0c8df4a6615622793287bfcff	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Lachnospirales; f__Lachnospiraceae; g__Clostridium_Q_134516	0.99314659
+016eaee10ab582deb01e359fad83416b	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales_650611; f__Pseudomonadaceae	0.999634605
+bcb1c350dff8020535b97ce0be0e721c	d__Bacteria	0.928192888
+cef2806ce699edc5425ef68531a51868	d__Bacteria	0.928172815
+d7cedd405c0d3e94fa32b16696ced76b	d__Bacteria	0.885420715
+b87ed16eab256ddb7eb8d652fdf0cf94	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Chitinophagales; f__Chitinophagaceae_966727; g__Flavisolibacter_B	0.995965008
+f51a581350e43660382efe2b69230019	d__Bacteria	0.973386064
+9f4c63ba1378dff695e9d88c747525ff	d__Bacteria; p__Verrucomicrobiota; c__Verrucomicrobiae; o__Verrucomicrobiales; f__Akkermansiaceae; g__Akkermansia; s__Akkermansia muciniphila_D_776786	0.998913896
+09b0a2688d18be1341e24d099b379411	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Methylococcales; f__Methylomonadaceae	0.989010832
+71e8b2ac29d334ca97f0f811625902c0	d__Bacteria	0.908309525
+cce077fe669298a7e26592c327a61e60	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Cytophagales; f__Cyclobacteriaceae_900466; g__Chryseotalea; s__	0.964414662
+92af7d1dbec827b096bb3f051cc5a691	d__Bacteria	0.925137066
+400c46636bb23b798ee5f3cbd6bd77ec	d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Chitinophagales; f__Saprospiraceae; g__RFSX01; s__RFSX01 sp009923745	0.837662813
+2207581e7ad5ce1e44614c8c97e18acb	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Mycoplasmatales; f__Mycoplasmoidaceae; g__Ureaplasma	0.997214088
+dbe1f1f5d11a2d4d61ed3e2e1e8468a8	d__Bacteria; p__Actinobacteriota; c__Coriobacteriia; o__Coriobacteriales	0.708736606
+1d0d1bc37139584d996b903b97f298fb	d__Bacteria; p__Firmicutes_D; c__Bacilli; o__Thermoactinomycetales_367745; f__Thermoactinomycetaceae; g__Thermoactinomyces_A; s__Thermoactinomyces_A vulgaris	0.844311628
+86af33785d905630acdeedcce548e21a	d__Bacteria; p__Actinobacteriota; c__Actinomycetia; o__Actinomycetales; f__Brevibacteriaceae; g__Brevibacterium	0.999952749
+177763150ea99cd0ac9b898cb57c4beb	d__Bacteria; p__Verrucomicrobiota; c__Verrucomicrobiae; o__Verrucomicrobiales; f__Akkermansiaceae; g__Akkermansia; s__Akkermansia muciniphila_D_776786	0.934288575
+3510c1c3da07f21f85e367be89d15939	d__Bacteria; p__Firmicutes_A; c__Clostridia_258483; o__Oscillospirales; f__Ruminococcaceae; g__Gemmiger_A_73129; s__Gemmiger_A_73129 qucibialis	0.995730486
+61426082055487eafe2ee54f2a981fce	d__Bacteria; p__Firmicutes_C; c__Negativicutes; o__Veillonellales; f__Veillonellaceae; g__Veillonella_A	0.999817358
+41a81e46174b2eef0a99567fc631c798	d__Bacteria; p__Firmicutes_C; c__Negativicutes; o__Acidaminococcales; f__Acidaminococcaceae; g__Phascolarctobacterium_A; s__Phascolarctobacterium_A faecium	0.999942114
+38492aeb3d3e711f7e0c068e56c2c631	d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales_595427; f__Burkholderiaceae_A_595427; g__Sutterella; s__Sutterella parvirubra	0.979093486
+bd83488c04963b7826a834b7e48c020c	d__Bacteria	0.98584166
